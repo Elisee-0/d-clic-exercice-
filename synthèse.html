@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Page synthèse des exercices HTML">
+  <title>Page Synthèse</title>
+</head>
+<body>
+  <h1>Page Synthèse — Exercice final</h1>
+
+  <p>Cette page récapitule les balises HTML apprises : titres, paragraphes, listes, images, liens et tableaux.</p>
+
+  <h2>Compétences</h2>
+  <ul>
+    <li>Structure de base HTML</li>
+    <li>Balises sémantiques</li>
+    <li>Images et attribut alt</li>
+  </ul>
+
+  <h2>Image et lien</h2>
+  <p><img src="images/photo.jpg" alt="Image de synthèse" width="600"></p>
+  <p>Voir la même image sur une autre page : <a href="synthese-2.html">Page avec la même image</a></p>
+
+  <h2>Tableau (5 lignes × 4 colonnes) avec fusions</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Col 1</th>
+        <th>Col 2</th>
+        <th>Col 3</th>
+        <th>Col 4</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>R1C1</td><td>R1C2</td><td>R1C3</td><td>R1C4</td>
+      </tr>
+      <tr>
+        <td>R2C1</td>
+        <td colspan="2">R2C2-3 (colspan=2)</td>
+        <td>R2C4</td>
+      </tr>
+      <tr>
+        <td>R3C1</td><td>R3C2</td><td>R3C3</td><td>R3C4</td>
+      </tr>
+      <tr>
+        <td rowspan="2">R4-5C1 (rowspan=2)</td>
+        <td>R4C2</td><td>R4C3</td><td>R4C4</td>
+      </tr>
+      <tr>
+        <td>R5C2</td><td>R5C3</td><td>R5C4</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
